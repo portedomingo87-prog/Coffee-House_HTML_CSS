@@ -166,28 +166,47 @@ a:hover {
 .footer {
     background-color: rgb(153, 37, 37);
     color: rgb(194, 191, 191);
-    padding: 20px;
+    padding: 15px;
     margin-top: 30px;
 }
 
 .contenedor-footer {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 100px;
     cursor: pointer;
 }
 
 .nav-footer {
     display: flex;
-    gap: 20px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
 }
 
-.texto-footer {
-    width: 100%;
-    text-align: center;
-    font-size: 15px;
+.iconos-redes {
+    display: flex;
+    gap: 10px;
+}
+
+.img-footer {
+    width: 45px;
+    height: 45px;
+    border-radius: 20px;
+}
+
+.text-footer {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.redes:hover {
+    color: rgb(3, 138, 3);;
+}
+
+.logo {
+    font-size: 20px;
 }
 
 /* Responsive para celulares */
