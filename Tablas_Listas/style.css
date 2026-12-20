@@ -85,3 +85,45 @@ h1:hover {
     background-color: #3498db;
     color: white;
 }
+
+.lista {
+    width: 500px;
+    margin: 25px auto;
+    padding: 18px;
+    background-color: yellowgreen;
+    border: 2px solid brown;
+    border-radius: 8px;
+}
+
+.lista h2 {
+    text-align: center;
+    color: #341f97;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.lista ol {
+    padding-left: 30px;
+}
+
+.lista li {
+    background-color: #dcdde1;
+    color: brown;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: all 300ms ease;
+}
+
+.lista li:hover {
+    background-color: brown;
+    color: white;
+    cursor: pointer;
+}
+
+h2:hover {
+    cursor: pointer;
+    color: #962e2e;
+    transition: all ease 300ms;
+}
