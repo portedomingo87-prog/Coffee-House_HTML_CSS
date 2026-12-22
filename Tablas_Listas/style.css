@@ -141,3 +141,51 @@ p:hover{
     color: #962e2e;
     transition: all ease 300ms;
 }
+
+/*Responsive para dispositivos moviles*/
+@media screen and (max-width: 600px) {
+    body {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    /*Tabla*/
+    table {
+        width: 95%;
+        font-size: 12px;
+    }
+
+    td, th {
+        padding: 6px;
+        overflow-wrap: anywhere;
+    }
+
+    /*Boton*/
+    .btn {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    /*Listas*/
+    .lista {
+        width: 95%;
+        padding: 12px;
+    }
+
+    .lista h2 {
+        font-size: 19px;
+    }
+
+    .lista li {
+        font-size: 14px;
+    }
+
+    /*Footer*/
+    .final {
+        margin: 15px;
+        font-size: 14px;
+    }
+}
